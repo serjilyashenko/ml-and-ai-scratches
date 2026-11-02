@@ -5,9 +5,9 @@ The projects are intentionally simple and educational.
 
 ## Projects
 
-- [TensorFlow Text Classification Demo](./tf-txt-classification-demo) - A tiny demo of text toxicity classification using TensorFlow.js
+- [RAG assistant](./rag-coursera-duke) — A retrieval-augmented generation (RAG) assistant (Python, Qdrant, LLM API).
 - [VanillaJS Binary Neural Network](./binary-js-nn) — a 2-layer VanillaJS neural network that learns XOR (AND, OR) using backpropagation.
 - [Neural Network in 77 Lines](./nn-in-77-lines) — A single-neuron network built from scratch in Python and JS.
-- [RAG assistant](./rag-coursera-duke) — A retrieval-augmented generation (RAG) assistant (Python, Qdrant, LLM API).
+- [TensorFlow Text Classification Demo](./tf-txt-classification-demo) - A tiny demo of text toxicity classification using TensorFlow.js
 
 More projects coming soon 🚀
