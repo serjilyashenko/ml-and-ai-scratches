@@ -3,9 +3,6 @@ name = "rag-coursera-duke"
 version = "0.1.0"
 description = "RAG system built while following the Coursera course Introduction to RAG"
 readme = "README.md"
-authors = [
-    { name = "Siarhei Ilyashenka", email = "age_bookend_0j@icloud.com" }
-]
 requires-python = ">=3.10,<3.11"
 dependencies = [
     "pandas==1.3.5",
