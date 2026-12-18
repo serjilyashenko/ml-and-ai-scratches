@@ -1,4 +1,4 @@
-# 🧠✨ Tiny ML Experiments 
+# 🧠🤖✨ ML and AI Scratches 
 
 This repository is going to be a collection of small, self-contained experiments in machine learning, neural networks, and so on.  
 The projects are intentionally simple and educational.
