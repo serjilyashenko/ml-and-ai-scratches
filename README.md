@@ -10,4 +10,8 @@ The projects are intentionally simple and educational.
 - [Neural Network in 77 Lines](./nn-in-77-lines) — A single-neuron network built from scratch in Python and JS.
 - [TensorFlow Text Classification Demo](./tf-txt-classification-demo) - A tiny demo of text toxicity classification using TensorFlow.js
 
+## Helpers
+
+- [Python notebook](./py-notebook/index.ipynb) - Python gists
+
 More projects coming soon 🚀
